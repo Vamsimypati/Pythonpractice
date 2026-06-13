@@ -1,0 +1,6 @@
+print("Hello World!")
+print("I Am Learning Python For AI!!")
+print("Hello")
+print("I am Learning Python")
+print("My Name is [Vamsi]")
+print("This Is The Great Day For My Coding")
